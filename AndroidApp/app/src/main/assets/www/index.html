@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <title>SICAM - Shinahota</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+    <!-- ================= MAPA (Fullscreen) ================= -->
+    <div id="map"></div>
+
+    <!-- Loader -->
+    <div id="loader" class="loader hidden">
+        <div class="spinner"></div>
+        <div class="loader__text">Cargando...</div>
+    </div>
+
+    <!-- ================= TOP SEARCH BAR ================= -->
+    <div class="mobile-topbar">
+        <div class="search-container">
+            <button class="admin-gear" title="Administración" onclick="toggleAdmin(true)"
+                style="background: none; border: none; cursor: pointer; color: var(--accent); font-size: 1.2rem; padding: 0 10px;">
+                <i class="fa-solid fa-gears"></i>
+            </button>
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input id="search-input" class="search-input" type="text" placeholder="Buscar propietario..."
+                autocomplete="off" />
+            <button id="search-clear" class="search-clear hidden" title="Limpiar">✕</button>
+        </div>
+        <!-- Search Results Dropdown -->
+        <div id="search-results" class="search-results hidden"></div>
+    </div>
+
+    <!-- ================= BOTTOM NAVIGATION / FABs ================= -->
+    <div class="mobile-controls">
+        <button id="btn-toggle-layers" class="fab" title="Capas">
+            <i class="fa-solid fa-layer-group"></i>
+        </button>
+
+        <button id="btn-locate" class="fab" title="Mi ubicación">
+            <i class="fa-solid fa-location-crosshairs"></i>
+        </button>
+
+        <button id="btn-home" class="fab" title="Inicio">
+            <i class="fa-solid fa-house"></i>
+        </button>
+
+        <div class="fab-spacer"></div>
+
+        <button id="btn-list-shortcut" class="fab" title="Lista" onclick="toggleModal('modal-list')">
+            <i class="fa-solid fa-table"></i>
+        </button>
+
+        <button id="btn-filters" class="fab" title="Filtros" onclick="toggleModal('modal-filters')">
+            <i class="fa-solid fa-filter"></i>
+        </button>
+
+        <button id="btn-dashboard" class="fab fab-primary" title="Dashboard"
+            onclick="toggleBottomSheet('sheet-dashboard')">
+            <i class="fa-solid fa-chart-pie"></i>
+        </button>
+    </div>
+
+    <!-- ================= MODAL FILTROS ================= -->
+    <div id="modal-filters" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Filtros</h3>
+                <button class="close-btn" onclick="toggleModal('modal-filters')">✕</button>
+            </div>
+            <div class="modal-body">
+                <div class="filter-group">
+                    <label>Central</label>
+                    <select id="filter-central" class="full-select">
+                        <option value="">Todos</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Sindicato</label>
+                    <select id="filter-sindicato" class="full-select">
+                        <option value="">Todos</option>
+                    </select>
+                </div>
+                <button class="btn-apply" onclick="toggleModal('modal-filters')">Aplicar / Cerrar</button>
+                <button id="btn-reset-filters" class="btn-block"
+                    style="margin-top: 10px; background: rgba(255, 85, 85, 0.2); border-color: rgba(255, 85, 85, 0.4);">Restablecer
+                    Filtros</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= BOTTOM SHEET DASHBOARD ================= -->
+    <div id="sheet-dashboard" class="bottom-sheet hidden">
+        <div class="sheet-drag-handle"></div>
+        <div class="sheet-content">
+            <div class="sheet-header">
+                <h3>Estadísticas</h3>
+                <button class="close-btn-sheet" onclick="toggleBottomSheet('sheet-dashboard')">✕</button>
+            </div>
+
+            <!-- KPIs -->
+            <div class="kpi-grid">
+                <div class="kpi-card">
+                    <small>Predios</small>
+                    <strong id="kpi-predios">—</strong>
+                </div>
+                <div class="kpi-card">
+                    <small>Estanques</small>
+                    <strong id="kpi-est-obser">—</strong>
+                </div>
+            </div>
+
+            <div class="kpi-row-buttons">
+                <button id="kpi-btn-completo" class="kpi-tag kpi-green">Completo <span
+                        id="kpi-completos">0</span></button>
+                <button id="kpi-btn-parcial" class="kpi-tag kpi-orange">Parcial <span
+                        id="kpi-parciales">0</span></button>
+                <button id="kpi-btn-sindatos" class="kpi-tag kpi-red">Sin Datos <span
+                        id="kpi-sindatos">0</span></button>
+            </div>
+
+            <!-- Chart -->
+            <div class="chart-container">
+                <div class="chart-header">
+                    <span id="chart-title">Tiene RUNSA?</span>
+                    <div class="chart-toggles">
+                        <button id="tab-chart-runsa" class="chart-toggle active">Runsa</button>
+                        <button id="tab-chart-species" class="chart-toggle">Especies</button>
+                    </div>
+                </div>
+                <div class="chart-relative">
+                    <canvas id="chart-runsa"></canvas>
+                    <button id="btn-reset-chart" class="chart-reset-btn hidden">Restablecer<br>valores</button>
+                </div>
+                <small id="chart-footnote">Click en gráfico para filtrar</small>
+            </div>
+
+            <!-- Table Button -->
+            <button id="btn-open-list" class="btn-block"
+                onclick="toggleBottomSheet('sheet-dashboard'); toggleModal('modal-list')">
+                <i class="fa-solid fa-table"></i> Ver Lista de Predios (<span id="drawer-count">0</span>)
+            </button>
+        </div>
+    </div>
+
+    <!-- ================= MODAL DETALLES (Replaces Map Popups) ================= -->
+    <div id="modal-details" class="modal full-screen hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="details-title">Detalles del Predio</h3>
+                <button class="close-btn" onclick="toggleModal('modal-details')">✕</button>
+            </div>
+            <div class="modal-body">
+                <div id="details-content" class="popup-wrap">
+                    <!-- JS fills this -->
+                </div>
+                <button id="btn-edit-predio" class="btn-block"
+                    style="margin-top: 20px; background: var(--primary-color);">
+                    <i class="fa-solid fa-pen-to-square"></i> Editar Información
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= MODAL FORMULARIO (EDICIÓN) ================= -->
+    <div id="modal-form" class="modal full-screen hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="form-title">Editar Predio</h3>
+                <button class="close-btn" onclick="toggleModal('modal-form')">✕</button>
+            </div>
+            <div class="modal-body">
+                <form id="dynamic-form" class="dynamic-form">
+                    <div id="form-fields-container">
+                        <!-- JS generates fields here -->
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn-apply btn-block">Guardar Cambios</button>
+                        <button type="button" class="btn-block btn-secondary"
+                            onclick="toggleModal('modal-form')">Cancelar</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= MODAL LISTA (Replaces Table Drawer) ================= -->
+    <div id="modal-list" class="modal full-screen hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Lista de Predios</h3>
+                <button class="close-btn" onclick="toggleModal('modal-list')">✕</button>
+            </div>
+            <div class="modal-body p-0">
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Nombre</th>
+                                <th>Estado</th>
+                                <th>Cel.</th>
+                                <th>Nro estanques</th>
+                                <th>Central</th>
+                                <th>Sindicato</th>
+                                <th>Fed.</th>
+                            </tr>
+                        </thead>
+                        <tbody id="table-body">
+                            <!-- JS Populates this -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= MODAL ADMINISTRACIÓN (SPA) ================= -->
+    <div id="modal-admin" class="modal full-screen hidden" style="z-index: 10001;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="logo-area" style="display: flex; align-items: center; gap: 10px;">
+                    <img src="./Logo/Logo.png" alt="Logo" style="height: 30px;">
+                    <h3 style="margin: 0; font-size: 1rem;">Gestión de Cambios</h3>
+                </div>
+                <button class="btn" onclick="toggleAdmin(false)"
+                    style="background: var(--secondary); color: white; padding: 6px 12px; border-radius: 6px; border: none; cursor: pointer;">
+                    <i class="fa-solid fa-arrow-left"></i> Volver al Mapa
+                </button>
+            </div>
+            <div class="modal-body">
+                <!-- Stats Row -->
+                <section class="stats-row"
+                    style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 20px;">
+                    <div class="stat-card"
+                        style="background: rgba(239, 255, 255, 0.05); padding: 15px; border-radius: 10px; border: 1px solid rgba(239, 255, 255, 0.1);">
+                        <h4 style="margin: 0 0 5px 0; font-size: 0.8rem; opacity: 0.7;">Pendientes</h4>
+                        <div id="admin-stat-pending" style="font-size: 1.5rem; font-weight: bold;">0</div>
+                    </div>
+                    <div class="stat-card"
+                        style="background: rgba(239, 255, 255, 0.05); padding: 15px; border-radius: 10px; border: 1px solid rgba(239, 255, 255, 0.1);">
+                        <h4 style="margin: 0 0 5px 0; font-size: 0.8rem; opacity: 0.7;">Aprobados</h4>
+                        <div id="admin-stat-approved" style="font-size: 1.5rem; font-weight: bold;">0</div>
+                    </div>
+                </section>
+
+                <div id="admin-loader" class="loader hidden">
+                    <div class="spinner"></div>
+                </div>
+
+                <div id="admin-editions-list" class="editions-list"
+                    style="display: flex; flex-direction: column; gap: 15px;">
+                    <!-- JS populates this -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= MODAL CONFIRMACIÓN PERSONALIZADO ================= -->
+    <div id="modal-confirm" class="modal hidden"
+        style="z-index: 10002; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.8);">
+        <div class="modal-content"
+            style="max-width: 320px; width: 90%; position: relative; transform: none; top: auto; left: auto; background: #1a2c2e; border: 1px solid rgba(255,255,255,0.1); padding: 20px; border-radius: 16px;">
+            <h4 id="confirm-message" style="margin: 0 0 20px 0; text-align: center; line-height: 1.4;">¿Estás
+                seguro?</h4>
+            <div style="display: flex; gap: 10px;">
+                <button id="btn-confirm-yes" class="btn-block"
+                    style="background: var(--primary-color); padding: 12px; margin: 0;">Sí, seguro</button>
+                <button id="btn-confirm-no" class="btn-block btn-secondary"
+                    style="padding: 12px; margin: 0;">Cancelar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= HIDDEN ELEMENTS (To satisfy app.js references) ================= -->
+    <!-- app.js references 'legend', 'btn-toggle-legend', 'legend-close', 'legend-content' -->
+    <!-- We'll keep them but style them specifically or let them be -->
+    <div id="legend" class="legend hidden">
+        <div class="legend__header">
+            <span class="legend__title">Leyenda</span>
+            <button id="legend-close">✕</button>
+        </div>
+        <div id="legend-content"></div>
+    </div>
+    <button id="btn-toggle-legend" class="hidden"></button>
+    <!-- Hidden button just to prevent JS error if we don't use it -->
+    <!-- app.js references drawer-toggle, table-drawer. We replaced with modal-list. 
+       We might need dummy elements or small script adapter. -->
+    <div id="table-drawer" class="hidden"></div>
+    <button id="drawer-toggle" class="hidden"></button>
+    <button id="btn-clear-dashboard-filters" class="hidden"></button>
+
+    <!-- ================= WELCOME SCREEN ================= -->
+    <div id="welcome-overlay" class="welcome-screen hidden">
+        <div class="welcome-content">
+            <h1 class="welcome-text">Bienvenido al Sistema de Catastro Acuícola Municipal (SICAM)</h1>
+            <p class="welcome-subtext">Esta aplicación muestra información de producción acuícola del municipio de
+                Shinahota</p>
+            <div class="welcome-logo-container">
+                <img src="./Logo/Logo.png" alt="Logo" class="welcome-logo" />
+            </div>
+            <button id="welcome-close" class="btn-start">Ingresar al Mapa</button>
+        </div>
+    </div>
+
+    <!-- ================= SCRIPTS ================= -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/shpjs@latest/dist/shp.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script src="./app.js"></script>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    <script>
+        function toggleAdmin(show) {
+            const modal = document.getElementById('modal-admin');
+            if (show) {
+                modal.classList.remove('hidden');
+                // Trigger refresh in app.js
+                if (window.refreshAdminData) window.refreshAdminData();
+            } else {
+                modal.classList.add('hidden');
+            }
+        }
+
+        // == UI HELPER SCRIPTS FOR MOBILE ==
+
+        function toggleModal(id) {
+            const el = document.getElementById(id);
+            if (el) el.classList.toggle('hidden');
+        }
+
+        function toggleBottomSheet(id) {
+            const el = document.getElementById(id);
+            if (el) el.classList.toggle('hidden');
+        }
+
+        // Fix for Search Clear Button visibility
+        const searchInput = document.getElementById('search-input');
+        const searchClear = document.getElementById('search-clear');
+        if (searchInput) {
+            searchInput.addEventListener('input', (e) => {
+                searchClear.classList.toggle('hidden', !e.target.value);
+            });
+        }
+
+        // LIST CLICK HANDLER ADAPTER
+        // app.js adds click events to TRs. When clicked, we should close the list modal so user sees map.
+        const tbody = document.getElementById('table-body');
+        if (tbody) {
+            const config = { attributes: false, childList: true, subtree: false };
+            const observer = new MutationObserver((mutations) => {
+                // Re-attach click listeners to close modal
+                tbody.querySelectorAll('tr').forEach(tr => {
+                    tr.addEventListener('click', () => {
+                        toggleModal('modal-list'); // Close list
+                    });
+                });
+            });
+            observer.observe(tbody, config);
+        }
+    </script>
+</body>
+
+</html>

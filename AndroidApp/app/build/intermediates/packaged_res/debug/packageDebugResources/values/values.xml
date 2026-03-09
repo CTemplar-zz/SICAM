@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#efffff</color>
+    <color name="black">#FF000000</color>
+    <color name="ic_background">#021a1d</color>
+    <color name="primary">#037663</color>
+    <color name="primary_dark">#021a1d</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">SICAM</string>
+    <style name="Base.Theme.AquacultureShinahota" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+    </style>
+    <style name="Theme.AquacultureShinahota" parent="Base.Theme.AquacultureShinahota"/>
+    <style name="Theme.AquacultureShinahota.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>

@@ -1,0 +1,4 @@
+com.shinahota.aquaculture.test.app-androidTest-0 C:\SICAM\AndroidApp\app\build\generated\res\resValues\androidTest\debug
+com.shinahota.aquaculture.test.app-mergeDebugAndroidTestResources-1 C:\SICAM\AndroidApp\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.shinahota.aquaculture.test.app-mergeDebugAndroidTestResources-2 C:\SICAM\AndroidApp\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.shinahota.aquaculture.test.app-debugAndroidTest-3 C:\SICAM\AndroidApp\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

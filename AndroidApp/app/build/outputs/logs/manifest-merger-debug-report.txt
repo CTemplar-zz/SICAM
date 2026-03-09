@@ -1,0 +1,332 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:2:1-35:12
+MERGED from [androidx.databinding:viewbinding:8.8.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\1273d04dfc7758ca70dfa06e82c72dab\transformed\viewbinding-8.8.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6c245ef7fd05a1794097ebcc051319f5\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\fauna\.gradle\caches\8.10.2\transforms\f19ca8fa42b0e1a787bbf0f36216da3b\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\25d89ab5004d73f1bdccb45e3aa75ea8\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\4d74a6775002bc48ffbc7223a5c4d4d3\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.webkit:webkit:1.9.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\438a4d42b0388e03b464e7ec144f3073\transformed\webkit-1.9.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\fa4d42eeb6b208943fbccfc76b04350f\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\33b53a4c1e58ad7fe16a208f08b346aa\transformed\emoji2-1.2.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\7e0010ceecc82e9aad03d83257636401\transformed\viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\fauna\.gradle\caches\8.10.2\transforms\3e1ecee7dd29c28c401ccfcff514b3c0\transformed\fragment-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\8e591f4874e9014357827c527592afcd\transformed\activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\fc6702a6e542be162c61b5186978dbde\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\c9867a81daae737bd6765d37646db0e3\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\0a26d070c403d607fc1fdfedccbed7d0\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\f3ca83a49c1b0a2f2d45215a252744da\transformed\transition-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\ac5512f467258b3e02b4be06beeb9612\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\12342889da10de016275ec079d69b570\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\00d5c22a349e4be96e58f708414e5cb5\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\2109b5014d96c6c77388e254c44d6e6d\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\9f7902178e3021fae3d9da7d1a1d06b8\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\fa20e6f2b05506ada928bdafbcab93b0\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\122dcc6bcc78d21914d06977ae26d17c\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.12.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6b30ec0498610ad881747a19506c9e8d\transformed\core-1.12.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\114750fa9766e121d063a1fb225a08a0\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\16651c2e19162ec98900fb16fa6a3302\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\e2d61ab6e13a0a815e543dd05a834d2a\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\72712e768ed7465687a7845ae85c7523\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\a2646e04fdba21279ca3e6928a22f20f\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\8c625bbea026eeb81c9be1ab2143ea6f\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\656085e19bf5c74d5bbc4427ecab5d14\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\091229b8cd7b5ebeb70ebde02d3b37ad\transformed\core-ktx-1.12.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\c529a4cb5ad5ac0395c83c468c2649db\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\5be1e571bfc408c94c06be1bb88efb21\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\7cea5590b67e7516e709276116aae6f1\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\24f83c6655f6667c50543bd0e6b59a5c\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\5d540dded6e4410c1deac0e2175a34fa\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\7df5a23198b5a459542a9d8bb3ed012c\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\2cf0279b89a4f451ff06fb9a04deb106\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\bd0988fc434aa54df9a5daf7a7dd581f\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\af70e9011251326b66e61990677d6624\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\2d00b67c24e3b0a1aed9d8039b3347c4\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\47b2740bf9293c397643354cda753dfc\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:5:5-67
+	android:name
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:5:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:6:5-79
+	android:name
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:6:22-76
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:7:5-79
+	android:name
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:7:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:8:5-81
+	android:name
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:8:22-78
+uses-permission#android.permission.CAMERA
+ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:9:5-65
+	android:name
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:9:22-62
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:10:5-80
+	android:name
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:10:22-77
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:11:5-81
+	android:name
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:11:22-78
+application
+ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:13:5-33:19
+INJECTED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:13:5-33:19
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6c245ef7fd05a1794097ebcc051319f5\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6c245ef7fd05a1794097ebcc051319f5\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\fauna\.gradle\caches\8.10.2\transforms\f19ca8fa42b0e1a787bbf0f36216da3b\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\fauna\.gradle\caches\8.10.2\transforms\f19ca8fa42b0e1a787bbf0f36216da3b\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\33b53a4c1e58ad7fe16a208f08b346aa\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\33b53a4c1e58ad7fe16a208f08b346aa\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.12.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6b30ec0498610ad881747a19506c9e8d\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6b30ec0498610ad881747a19506c9e8d\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\16651c2e19162ec98900fb16fa6a3302\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\16651c2e19162ec98900fb16fa6a3302\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\5d540dded6e4410c1deac0e2175a34fa\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\5d540dded6e4410c1deac0e2175a34fa\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\7df5a23198b5a459542a9d8bb3ed012c\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\7df5a23198b5a459542a9d8bb3ed012c\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6b30ec0498610ad881747a19506c9e8d\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:20:9-35
+	android:label
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:18:9-41
+	android:fullBackupContent
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:16:9-54
+	android:roundIcon
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:19:9-44
+	tools:targetApi
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:22:9-29
+	android:icon
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:17:9-39
+	android:allowBackup
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:14:9-35
+	android:theme
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:21:9-58
+	android:dataExtractionRules
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:15:9-65
+activity#com.shinahota.aquaculture.MainActivity
+ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:23:9-32:20
+	android:exported
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:25:13-36
+	android:configChanges
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:26:13-87
+	android:theme
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:27:13-74
+	android:name
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:24:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:28:13-31:29
+action#android.intent.action.MAIN
+ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:29:17-69
+	android:name
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:29:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:30:17-77
+	android:name
+		ADDED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml:30:27-74
+uses-sdk
+INJECTED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml
+INJECTED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.8.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\1273d04dfc7758ca70dfa06e82c72dab\transformed\viewbinding-8.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.8.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\1273d04dfc7758ca70dfa06e82c72dab\transformed\viewbinding-8.8.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6c245ef7fd05a1794097ebcc051319f5\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6c245ef7fd05a1794097ebcc051319f5\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\fauna\.gradle\caches\8.10.2\transforms\f19ca8fa42b0e1a787bbf0f36216da3b\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\fauna\.gradle\caches\8.10.2\transforms\f19ca8fa42b0e1a787bbf0f36216da3b\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\25d89ab5004d73f1bdccb45e3aa75ea8\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\25d89ab5004d73f1bdccb45e3aa75ea8\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\4d74a6775002bc48ffbc7223a5c4d4d3\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\4d74a6775002bc48ffbc7223a5c4d4d3\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.webkit:webkit:1.9.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\438a4d42b0388e03b464e7ec144f3073\transformed\webkit-1.9.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.webkit:webkit:1.9.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\438a4d42b0388e03b464e7ec144f3073\transformed\webkit-1.9.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\fa4d42eeb6b208943fbccfc76b04350f\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\fa4d42eeb6b208943fbccfc76b04350f\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\33b53a4c1e58ad7fe16a208f08b346aa\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\33b53a4c1e58ad7fe16a208f08b346aa\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\7e0010ceecc82e9aad03d83257636401\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\7e0010ceecc82e9aad03d83257636401\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\fauna\.gradle\caches\8.10.2\transforms\3e1ecee7dd29c28c401ccfcff514b3c0\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\fauna\.gradle\caches\8.10.2\transforms\3e1ecee7dd29c28c401ccfcff514b3c0\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\8e591f4874e9014357827c527592afcd\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\8e591f4874e9014357827c527592afcd\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\fc6702a6e542be162c61b5186978dbde\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\fc6702a6e542be162c61b5186978dbde\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\c9867a81daae737bd6765d37646db0e3\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\c9867a81daae737bd6765d37646db0e3\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\0a26d070c403d607fc1fdfedccbed7d0\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\0a26d070c403d607fc1fdfedccbed7d0\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\f3ca83a49c1b0a2f2d45215a252744da\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\f3ca83a49c1b0a2f2d45215a252744da\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\ac5512f467258b3e02b4be06beeb9612\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\ac5512f467258b3e02b4be06beeb9612\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\12342889da10de016275ec079d69b570\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\12342889da10de016275ec079d69b570\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\00d5c22a349e4be96e58f708414e5cb5\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\00d5c22a349e4be96e58f708414e5cb5\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\2109b5014d96c6c77388e254c44d6e6d\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\2109b5014d96c6c77388e254c44d6e6d\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\9f7902178e3021fae3d9da7d1a1d06b8\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\9f7902178e3021fae3d9da7d1a1d06b8\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\fa20e6f2b05506ada928bdafbcab93b0\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\fa20e6f2b05506ada928bdafbcab93b0\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\122dcc6bcc78d21914d06977ae26d17c\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\122dcc6bcc78d21914d06977ae26d17c\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6b30ec0498610ad881747a19506c9e8d\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6b30ec0498610ad881747a19506c9e8d\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\114750fa9766e121d063a1fb225a08a0\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\114750fa9766e121d063a1fb225a08a0\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\16651c2e19162ec98900fb16fa6a3302\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\16651c2e19162ec98900fb16fa6a3302\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\e2d61ab6e13a0a815e543dd05a834d2a\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\e2d61ab6e13a0a815e543dd05a834d2a\transformed\lifecycle-livedata-core-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\72712e768ed7465687a7845ae85c7523\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\72712e768ed7465687a7845ae85c7523\transformed\lifecycle-livedata-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\a2646e04fdba21279ca3e6928a22f20f\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\a2646e04fdba21279ca3e6928a22f20f\transformed\lifecycle-viewmodel-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\8c625bbea026eeb81c9be1ab2143ea6f\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\8c625bbea026eeb81c9be1ab2143ea6f\transformed\lifecycle-runtime-2.6.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\656085e19bf5c74d5bbc4427ecab5d14\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\656085e19bf5c74d5bbc4427ecab5d14\transformed\lifecycle-viewmodel-savedstate-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\091229b8cd7b5ebeb70ebde02d3b37ad\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\091229b8cd7b5ebeb70ebde02d3b37ad\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\c529a4cb5ad5ac0395c83c468c2649db\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\c529a4cb5ad5ac0395c83c468c2649db\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\5be1e571bfc408c94c06be1bb88efb21\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\5be1e571bfc408c94c06be1bb88efb21\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\7cea5590b67e7516e709276116aae6f1\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\7cea5590b67e7516e709276116aae6f1\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\24f83c6655f6667c50543bd0e6b59a5c\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\24f83c6655f6667c50543bd0e6b59a5c\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\5d540dded6e4410c1deac0e2175a34fa\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\5d540dded6e4410c1deac0e2175a34fa\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\7df5a23198b5a459542a9d8bb3ed012c\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\7df5a23198b5a459542a9d8bb3ed012c\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\2cf0279b89a4f451ff06fb9a04deb106\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\2cf0279b89a4f451ff06fb9a04deb106\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\bd0988fc434aa54df9a5daf7a7dd581f\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\bd0988fc434aa54df9a5daf7a7dd581f\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\af70e9011251326b66e61990677d6624\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\af70e9011251326b66e61990677d6624\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\2d00b67c24e3b0a1aed9d8039b3347c4\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\2d00b67c24e3b0a1aed9d8039b3347c4\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\47b2740bf9293c397643354cda753dfc\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\47b2740bf9293c397643354cda753dfc\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\SICAM\AndroidApp\app\src\main\AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\33b53a4c1e58ad7fe16a208f08b346aa\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\16651c2e19162ec98900fb16fa6a3302\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\16651c2e19162ec98900fb16fa6a3302\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\7df5a23198b5a459542a9d8bb3ed012c\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\7df5a23198b5a459542a9d8bb3ed012c\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\33b53a4c1e58ad7fe16a208f08b346aa\transformed\emoji2-1.2.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\33b53a4c1e58ad7fe16a208f08b346aa\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\33b53a4c1e58ad7fe16a208f08b346aa\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\33b53a4c1e58ad7fe16a208f08b346aa\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\33b53a4c1e58ad7fe16a208f08b346aa\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\33b53a4c1e58ad7fe16a208f08b346aa\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\33b53a4c1e58ad7fe16a208f08b346aa\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6b30ec0498610ad881747a19506c9e8d\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6b30ec0498610ad881747a19506c9e8d\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6b30ec0498610ad881747a19506c9e8d\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+permission#com.shinahota.aquaculture.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6b30ec0498610ad881747a19506c9e8d\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6b30ec0498610ad881747a19506c9e8d\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6b30ec0498610ad881747a19506c9e8d\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6b30ec0498610ad881747a19506c9e8d\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6b30ec0498610ad881747a19506c9e8d\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+uses-permission#com.shinahota.aquaculture.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6b30ec0498610ad881747a19506c9e8d\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6b30ec0498610ad881747a19506c9e8d\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\16651c2e19162ec98900fb16fa6a3302\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\16651c2e19162ec98900fb16fa6a3302\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\fauna\.gradle\caches\8.10.2\transforms\16651c2e19162ec98900fb16fa6a3302\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\fauna\.gradle\caches\8.10.2\transforms\6e3d0fd105c0f6942c52a1d57721ba99\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92

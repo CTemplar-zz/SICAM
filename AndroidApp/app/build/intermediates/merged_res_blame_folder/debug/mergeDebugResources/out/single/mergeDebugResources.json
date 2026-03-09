@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "C:\\Users\\fauna\\.gradle\\daemon\\8.10.2\\com.shinahota.aquaculture.app-debug-4:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\fauna\\.gradle\\daemon\\8.10.2\\com.shinahota.aquaculture.app-main-6:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.shinahota.aquaculture.app-debug-4:/mipmap-anydpi-v26_ic_main.xml.flat",
+        "source": "com.shinahota.aquaculture.app-main-6:/mipmap-anydpi-v26/ic_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\fauna\\.gradle\\daemon\\8.10.2\\com.shinahota.aquaculture.app-debug-4:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\fauna\\.gradle\\daemon\\8.10.2\\com.shinahota.aquaculture.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\fauna\\.gradle\\daemon\\8.10.2\\com.shinahota.aquaculture.app-debug-4:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\fauna\\.gradle\\daemon\\8.10.2\\com.shinahota.aquaculture.app-main-6:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\fauna\\.gradle\\daemon\\8.10.2\\com.shinahota.aquaculture.app-debug-4:\\drawable_ic_main.png.flat",
+        "source": "C:\\Users\\fauna\\.gradle\\daemon\\8.10.2\\com.shinahota.aquaculture.app-main-6:\\drawable\\ic_main.png"
+    },
+    {
+        "merged": "C:\\Users\\fauna\\.gradle\\daemon\\8.10.2\\com.shinahota.aquaculture.app-debug-4:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\fauna\\.gradle\\daemon\\8.10.2\\com.shinahota.aquaculture.app-main-6:\\drawable\\ic_launcher.xml"
+    }
+]
