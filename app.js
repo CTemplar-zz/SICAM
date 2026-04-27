@@ -739,8 +739,8 @@ function renderLegend() {
 
   addIfActive("Caminos (ref)", layerCaminos, `
     <div class="legend-row"><span class="legend-swatch" style="background:#efffff"></span>Asfalto</div>
-    <div class="legend-row"><span class="legend-swatch" style="background:#01907a"></span>Camino de tierra</div>
-    <div class="legend-row"><span class="legend-swatch" style="background:#07b14d"></span>Comunal</div>
+    <div class="legend-row"><span class="legend-swatch" style="background:#aa700b"></span>Camino de tierra</div>
+    <div class="legend-row"><span class="legend-swatch" style="background:#f9f906"></span>Comunal</div>
     <div class="legend-row"><span class="legend-swatch" style="background:#00868d"></span>Vías secundarias</div>
   `);
 
@@ -1048,10 +1048,10 @@ function rebuildFilteredLayers() {
     onEachFeature: onEachCatastro
   });
 
-  // estanques filtrados (mismos campos que catastro) -> aplica filtros completos
+  // estanques filtrados por central/sindicato únicamente (no por estado/runsa/especie)
   layerEstanquesFiltered = L.geoJSON(estanquesGJ_ALL, {
     style: styleEstanques,
-    filter: (f) => passesFiltersCatastro(f.properties || {})
+    filter: (f) => passesFiltersSindicatos(f.properties || {})
   });
 
   // overlays
